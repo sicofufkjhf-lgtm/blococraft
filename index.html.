@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BlocoCraft — Seu mundo começa aqui</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;600;700;800;900&display=swap');
+:root{--green:#69c744;--dark:#17251c;--cream:#f5f0d8;--brown:#76502e;--lime:#a5e85a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#18251e;color:var(--cream);font-family:Nunito,Arial,sans-serif}
+header{position:absolute;top:0;left:0;width:100%;padding:22px 7%;display:flex;align-items:center;justify-content:space-between;z-index:2}
+.logo{font-family:'Press Start 2P',monospace;font-size:15px;color:#fff;text-shadow:3px 3px #386d2b}
+.logo span{color:var(--lime)}nav{display:flex;gap:26px}nav a{color:white;text-decoration:none;font-weight:900;font-size:14px}nav a:hover{color:var(--lime)}
+.hero{min-height:720px;display:flex;align-items:center;padding:130px 8% 80px;position:relative;overflow:hidden;background:linear-gradient(180deg,rgba(15,35,26,.15),#18251e 96%),linear-gradient(110deg,#4e9fbd,#9bd5cf 58%,#d7d28b)}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,34,26,.78),rgba(12,34,26,.12))}
+.hero-content{position:relative;z-index:1;max-width:650px}
+.eyebrow{display:inline-block;background:#263d2b;border:2px solid #a5e85a;padding:9px 13px;color:var(--lime);font-weight:900;letter-spacing:2px;font-size:11px}
+h1{font-family:'Press Start 2P',monospace;font-size:clamp(30px,5vw,58px);line-height:1.45;margin:25px 0;color:white;text-shadow:5px 5px #315b2a}
+h1 em{font-style:normal;color:#a8ef62}.hero p{font-size:19px;line-height:1.7;max-width:520px;color:#f2f5e9}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;padding:15px 20px;background:var(--green);color:#132313;text-decoration:none;font-weight:900;border:0;border-bottom:5px solid #347b2a;cursor:pointer;font-size:14px;transition:.15s}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.08)}.btn.secondary{background:#e7dfbd;border-color:#a79a6d}
+.pixel-sun{position:absolute;right:13%;top:19%;width:100px;height:100px;background:#ffe58a;box-shadow:0 0 0 14px rgba(255,229,138,.15)}
+.landscape{position:absolute;bottom:0;left:0;width:100%;height:155px;background:linear-gradient(180deg,#79bd45 0 24%,#6b482b 24%);clip-path:polygon(0 30%,12% 30%,12% 10%,27% 10%,27% 42%,43% 42%,43% 0,59% 0,59% 35%,74% 35%,74% 15%,88% 15%,88% 45%,100% 45%,100% 100%,0 100%)}
+section{padding:85px 8%;}.section-title{text-align:center;margin-bottom:45px}.section-title small{color:var(--lime);font-weight:900;letter-spacing:3px}.section-title h2{font-family:'Press Start 2P',monospace;font-size:clamp(19px,3vw,30px);line-height:1.6;margin:17px 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#26382c;border:3px solid #3c5b3b;box-shadow:7px 7px 0 #0d1711;padding:28px;min-height:220px}
+.card .emoji{font-size:38px}.card h3{font-size:20px;margin:15px 0 8px}.card p{color:#c8d4c2;line-height:1.6;margin:0}
+.server{background:#d6e7b2;color:#1d2c1c;text-align:center}
+.server .section-title h2{color:#213b22}.server p{font-size:17px}.ip{display:inline-flex;align-items:center;gap:15px;margin:18px auto 0;padding:14px 16px;background:#1d2d20;color:#b9f17a;font-family:monospace;font-size:18px;border:3px solid #456b39}
+.ip button{border:0;background:#a5e85a;padding:9px 12px;font-weight:900;cursor:pointer}
+footer{text-align:center;padding:28px;color:#aebba9;font-size:13px}
+@media(max-width:760px){header{padding:18px 5%;align-items:flex-start}.logo{font-size:11px}nav{gap:12px;flex-wrap:wrap;justify-content:flex-end}nav a{font-size:12px}.hero{min-height:690px;padding:135px 7% 100px}.hero p{font-size:16px}.cards{grid-template-columns:1fr}section{padding:65px 7%}.pixel-sun{right:8%;top:27%;width:55px;height:55px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">BLOCO<span>CRAFT</span></div>
+  <nav><a href="#aventura">A aventura</a><a href="#recursos">Recursos</a><a href="#servidor">Servidor</a></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="pixel-sun"></div>
+  <div class="hero-content">
+    <span class="eyebrow">⛏️ UM UNIVERSO DE POSSIBILIDADES</span>
+    <h1>CONSTRUA<br>SEU <em>MUNDO.</em></h1>
+    <p>Explore cavernas misteriosas, construa sua base dos sonhos e viva aventuras épicas em um mundo feito de blocos!</p>
+    <div class="actions"><a class="btn" href="#aventura">COMEÇAR A AVENTURA</a><a class="btn secondary" href="#servidor">VER SERVIDOR</a></div>
+  </div>
+  <div class="landscape"></div>
+</section>
+<section id="aventura">
+  <div class="section-title"><small>SUA JORNADA COMEÇA AGORA</small><h2>O QUE VOCÊ VAI FAZER?</h2></div>
+  <div class="cards">
+    <article class="card"><div class="emoji">🌲</div><h3>Explore</h3><p>Descubra florestas, montanhas, cavernas e lugares secretos cheios de surpresas.</p></article>
+    <article class="card"><div class="emoji">🏡</div><h3>Construa</h3><p>Use sua criatividade para criar casas, castelos e cidades bloco por bloco.</p></article>
+    <article class="card"><div class="emoji">⚔️</div><h3>Sobreviva</h3><p>Prepare seus equipamentos, enfrente desafios e proteja sua base durante a noite.</p></article>
+  </div>
+</section>
+<section id="recursos">
+  <div class="section-title"><small>UM MUNDO, MUITAS POSSIBILIDADES</small><h2>SEU JEITO DE JOGAR</h2></div>
+  <div class="cards">
+    <article class="card"><div class="emoji">🧭</div><h3>Novos horizontes</h3><p>Viaje por biomas diferentes e encontre recursos para sua próxima grande criação.</p></article>
+    <article class="card"><div class="emoji">💎</div><h3>Grandes descobertas</h3><p>Minere, reúna materiais raros e transforme recursos em ferramentas poderosas.</p></article>
+    <article class="card"><div class="emoji">🤝</div><h3>Jogue junto</h3><p>Chame seus amigos para construir, explorar e inventar histórias em equipe.</p></article>
+  </div>
+</section>
+<section class="server" id="servidor">
+  <div class="section-title"><small>VAMOS JOGAR?</small><h2>ENTRE NESSA AVENTURA</h2></div>
+  <p>Este espaço pode receber o endereço do seu servidor ou comunidade.</p>
+  <div class="ip"><span id="server-ip">Bedrock.nerdzone.gg</span><button onclick="copyIP()">COPIAR</button></div>
+  <p id="copy-msg" aria-live="polite"></p>
+</section>
+</main>
+<footer>Feito com ❤️ e muitos blocos. BlocoCraft é um projeto de fã, não afiliado à Mojang ou à Microsoft.</footer>
+<script>
+function copyIP(){
+ const value=document.getElementById('server-ip').textContent;
+ if(navigator.clipboard && window.isSecureContext){
+   navigator.clipboard.writeText(value).then(()=>showCopied(true)).catch(()=>fallbackCopy(value));
+ } else { fallbackCopy(value); }
+}
+function fallbackCopy(value){
+ const field=document.createElement('textarea');
+ field.value=value; field.style.position='fixed'; field.style.opacity='0';
+ document.body.appendChild(field); field.select();
+ let ok=false; try{ok=document.execCommand('copy');}catch(e){}
+ field.remove(); showCopied(ok);
+}
+function showCopied(ok=true){
+ const message=document.getElementById('copy-msg');
+ message.textContent=ok?'✅ IP copiado! Agora é só colar no Minecraft.':'Não foi possível copiar automaticamente. IP: Bedrock.nerdzone.gg';
+}
+</script>
+</body>
+</html>
